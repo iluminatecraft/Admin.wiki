@@ -724,19 +724,3 @@ Causes several of the startup messages to be hidden when silent mode is enabled.
 [Back to Top](#wiki-top)
 
 ---
-
-## Sleep Command \*\*WARNING: THIS COMMAND IS CURRENTLY BROKEN!!!\*\*
-#### Description:
-Takes you to the last bed you slept in.
-#### Usage:
-`/mv sleep`
-#### Examples:
-`/mv sleep`
-#### Aliases:
-`/mv sleep`
-#### Permission:
-`multiverse.sleep`
-#### Details:
-Takes you to the last bed you slept in.
-
-[Back to Top](#wiki-top)
